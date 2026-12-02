@@ -1,4 +1,4 @@
-# heston_model_and_volatility_surfaces
+# Heston Model and Volatility Surfaces
 
 When an option quote is missing, how accurately can neighboring quotes recover its price, and how much does that accuracy matter for hedging? This project studies both questions using 2024–2025 Taiwan Futures Exchange (TAIFEX) closing bid and ask quotes. In the 2025 matched experiment, Surface SVI (SSVI) recovered 87.8% of hidden prices inside the quoted spread, compared with 85.1% for Heston. When both supplied implied volatility to the same Black delta, their five-session hedge errors differed by only NT$6 per written option.
 
